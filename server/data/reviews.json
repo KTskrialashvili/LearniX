@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "lessonId": 6,
+    "tutorId": 1,
+    "studentId": 1,
+    "rating": 10,
+    "comment": "Elena explained every step clearly and gave me exactly the right practice problems.",
+    "createdAt": "2026-06-21T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "lessonId": 20,
+    "tutorId": 1,
+    "studentId": 6,
+    "rating": 9,
+    "comment": "Very patient and well prepared. The lesson notes were especially useful.",
+    "createdAt": "2026-06-18T10:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "lessonId": 21,
+    "tutorId": 2,
+    "studentId": 1,
+    "rating": 9,
+    "comment": "David made programming feel approachable and helped me find my own mistakes.",
+    "createdAt": "2026-06-16T10:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "lessonId": 22,
+    "tutorId": 3,
+    "studentId": 1,
+    "rating": 10,
+    "comment": "A fun, focused conversation lesson. I spoke more Spanish than I expected.",
+    "createdAt": "2026-06-14T10:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "lessonId": 23,
+    "tutorId": 4,
+    "studentId": 6,
+    "rating": 8,
+    "comment": "Good discussion and helpful feedback on my essay outline.",
+    "createdAt": "2026-06-12T10:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "lessonId": 24,
+    "tutorId": 5,
+    "studentId": 1,
+    "rating": 9,
+    "comment": "Ana connected the chemistry theory to examples I could actually remember.",
+    "createdAt": "2026-06-10T10:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "lessonId": 25,
+    "tutorId": 6,
+    "studentId": 6,
+    "rating": 10,
+    "comment": "The literature analysis was structured, clear and very useful for my exam.",
+    "createdAt": "2026-06-08T10:00:00.000Z"
+  }
+]

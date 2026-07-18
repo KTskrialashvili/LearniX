@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "headline": "Mathematics made clear and practical",
+    "bio": "I help students turn difficult formulas into a sequence of simple ideas. My lessons combine short explanations, guided examples and independent practice, with a plan tailored to each learner.",
+    "qualification": "MSc in Applied Mathematics, University of Bologna",
+    "experienceYears": 8,
+    "subjects": [
+      "Mathematics",
+      "Physics",
+      "Calculus",
+      "Linear Algebra",
+      "Mechanics"
+    ],
+    "price": 55,
+    "location": "Online · Tbilisi",
+    "languages": ["English", "Italian"],
+    "accent": "#5f6cf8"
+  },
+  {
+    "id": 2,
+    "userId": 3,
+    "headline": "Patient programming mentor for beginners",
+    "bio": "We learn by building small, useful projects. I teach the reasoning behind code, not just syntax, and help students become confident at debugging their own work.",
+    "qualification": "BSc Computer Science, KAIST",
+    "experienceYears": 6,
+    "subjects": [
+      "Computer Science",
+      "Mathematics",
+      "Programming",
+      "Data Structures",
+      "Statistics"
+    ],
+    "price": 70,
+    "location": "Online",
+    "languages": ["English", "Korean"],
+    "accent": "#ee805f"
+  },
+  {
+    "id": 3,
+    "userId": 4,
+    "headline": "Speak Spanish naturally and confidently",
+    "bio": "Conversation-focused Spanish lessons with clear grammar support. I work with complete beginners, university students and adults preparing to travel or work abroad.",
+    "qualification": "MA in Language Education, University of Salamanca",
+    "experienceYears": 10,
+    "subjects": ["English", "Spanish", "Academic Writing"],
+    "price": 50,
+    "location": "Online · Batumi",
+    "languages": ["Spanish", "English", "Portuguese"],
+    "accent": "#26a77b"
+  },
+  {
+    "id": 4,
+    "userId": 5,
+    "headline": "Understand the story behind every event",
+    "bio": "My history lessons use timelines, primary sources and discussion to make complex periods memorable. I also support essay planning and exam preparation.",
+    "qualification": "PhD Candidate in Modern History, University of Edinburgh",
+    "experienceYears": 5,
+    "subjects": ["History", "Geography", "Academic Writing"],
+    "price": 45,
+    "location": "Online",
+    "languages": ["English"],
+    "accent": "#a96bd3"
+  },
+  {
+    "id": 5,
+    "userId": 7,
+    "headline": "Science explained through everyday examples",
+    "bio": "I teach school science and advanced chemistry with diagrams, experiments and focused exam practice. My goal is to help students understand why a reaction happens instead of memorizing it.",
+    "qualification": "MSc in Chemistry, Ivane Javakhishvili Tbilisi State University",
+    "experienceYears": 7,
+    "subjects": ["Chemistry", "Biology", "Organic Chemistry"],
+    "price": 50,
+    "location": "Tbilisi · Online",
+    "languages": ["Georgian", "English"],
+    "accent": "#d88335"
+  },
+  {
+    "id": 6,
+    "userId": 8,
+    "headline": "Strong foundations for school and university",
+    "bio": "I support students with Georgian literature, geography and introductory economics. Lessons include clear summaries, source analysis and structured preparation for school exams.",
+    "qualification": "MA in Education, Ilia State University",
+    "experienceYears": 9,
+    "subjects": ["Georgian Language & Literature", "Geography", "Economics"],
+    "price": 42,
+    "location": "Kutaisi · Online",
+    "languages": ["Georgian", "English"],
+    "accent": "#2d91a5"
+  }
+]

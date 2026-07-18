@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Maya Chen",
+    "email": "student@learnix.demo",
+    "passwordHash": "$2b$10$2F6uevJo4LNo7xujps7hje0GBq2OXEijRHBCphkYswxYHtxt1PcLC",
+    "role": "student",
+    "createdAt": "2026-06-12T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Elena Rossi",
+    "email": "tutor@learnix.demo",
+    "passwordHash": "$2b$10$iDT079Wm5Wgb0cEBABrY0u7T/jVDF3mmdtvxiWpwd3fl01kiJiN1a",
+    "role": "tutor",
+    "createdAt": "2026-04-03T09:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "name": "David Kim",
+    "email": "david@learnix.demo",
+    "passwordHash": "$2b$10$TTJk2is//GUdSvjJuK4VNOrvP5Ko2PjgDagma8/Snciaaui3ihPRm",
+    "role": "tutor",
+    "createdAt": "2026-04-08T11:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Sofia Martinez",
+    "email": "sofia@learnix.demo",
+    "passwordHash": "$2b$10$SD.sR6wwdaNFKNATy8ikPOy7i2GL0g1P3xKTH43B0VyXi89A/kNz2",
+    "role": "tutor",
+    "createdAt": "2026-04-14T15:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Noah Williams",
+    "email": "noah@learnix.demo",
+    "passwordHash": "$2b$10$jinw5GtfbnbxUQXWiyyA8.WtyfdBv9Q5wCQjMyVnnjmY5bvU3FFQy",
+    "role": "tutor",
+    "createdAt": "2026-05-01T08:30:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "Liam Brooks",
+    "email": "liam@learnix.demo",
+    "passwordHash": "$2b$10$2F6uevJo4LNo7xujps7hje0GBq2OXEijRHBCphkYswxYHtxt1PcLC",
+    "role": "student",
+    "createdAt": "2026-06-18T13:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "name": "Ana Kapanadze",
+    "email": "ana@learnix.demo",
+    "passwordHash": "$2b$10$iDT079Wm5Wgb0cEBABrY0u7T/jVDF3mmdtvxiWpwd3fl01kiJiN1a",
+    "role": "tutor",
+    "createdAt": "2026-05-08T10:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "name": "Giorgi Beridze",
+    "email": "giorgi@learnix.demo",
+    "passwordHash": "$2b$10$iDT079Wm5Wgb0cEBABrY0u7T/jVDF3mmdtvxiWpwd3fl01kiJiN1a",
+    "role": "tutor",
+    "createdAt": "2026-05-16T10:00:00.000Z"
+  },
+  {
+    "id": 9,
+    "name": "test",
+    "email": "test@gmail.com",
+    "passwordHash": "$2b$10$Zi1AL3v27EweAzYWMY6D7e.b37uxIcFE/DqhoQ1..P5bKh67YYRtC",
+    "role": "student",
+    "createdAt": "2026-07-18T13:48:35.643Z"
+  }
+]

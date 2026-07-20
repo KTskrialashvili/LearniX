@@ -1508,6 +1508,14 @@ app.use((error, _req, res, _next) => {
   res.status(error.status || 500).json({ message });
 });
 
-app.listen(port, () => {
-  console.log(`LearniX API using Supabase at http://localhost:${port}`);
-});
+const isMainModule =
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isMainModule) {
+  app.listen(port, () => {
+    console.log(`LearniX API using Supabase at http://localhost:${port}`);
+  });
+}
+
+export default app;

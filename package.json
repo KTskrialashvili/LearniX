@@ -6,8 +6,8 @@
   "scripts": {
     "dev": "concurrently -k -n API,WEB -c blue,green \"npm:dev:server\" \"npm:dev:client\"",
     "dev:client": "vite",
-    "dev:server": "node --watch server/index.js",
-    "start": "node server/index.js",
+    "dev:server": "node --watch server/start.js",
+    "start": "node server/start.js",
     "build": "vite build",
     "lint": "oxlint",
     "format": "prettier --write src server README.md PROJECT_DESCRIPTION.md",

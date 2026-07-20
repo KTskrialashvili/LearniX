@@ -1,15 +1,10 @@
 import express from "express";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import { allowRoles, authenticate } from "./auth.js";
 import { requireData, supabaseForToken, supabasePublic } from "./supabase.js";
 
 const app = express();
-const port = Number(process.env.PORT) || 4000;
-const rootDirectory = path.resolve(
-  path.dirname(fileURLToPath(import.meta.url)),
-  "..",
-);
+const rootDirectory = process.cwd();
 
 app.use(express.json({ limit: "200kb" }));
 
@@ -1507,15 +1502,5 @@ app.use((error, _req, res, _next) => {
         : error.message || "Something went wrong on the server.";
   res.status(error.status || 500).json({ message });
 });
-
-const isMainModule =
-  process.argv[1] &&
-  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
-
-if (isMainModule) {
-  app.listen(port, () => {
-    console.log(`LearniX API using Supabase at http://localhost:${port}`);
-  });
-}
 
 export default app;
